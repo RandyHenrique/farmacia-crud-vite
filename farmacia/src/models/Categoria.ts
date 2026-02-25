@@ -1,5 +1,8 @@
+import type { ReactNode } from "react";
+
 export default interface Categoria {
+    [x: string]: ReactNode;
     id: number;
-    nome: string;
+  
     descricao: string;
 }
